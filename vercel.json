@@ -203,6 +203,46 @@
       "permanent": true
     },
     {
+      "source": "/blog/pvc-vloer-in-den-bosch",
+      "destination": "/pvc-vloer-in-den-bosch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pvc-vloer-in-den-bosch/",
+      "destination": "/pvc-vloer-in-den-bosch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/visgraat-pvc-vloer",
+      "destination": "/visgraat-pvc-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/visgraat-pvc-vloer/",
+      "destination": "/visgraat-pvc-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/woonwinkel-den-bosch",
+      "destination": "/woonwinkel-den-bosch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/woonwinkel-den-bosch/",
+      "destination": "/woonwinkel-den-bosch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/de-juiste-zonwering-voor-uw-huis",
+      "destination": "/de-juiste-zonwering-voor-uw-huis",
+      "permanent": true
+    },
+    {
+      "source": "/blog/de-juiste-zonwering-voor-uw-huis/",
+      "destination": "/de-juiste-zonwering-voor-uw-huis",
+      "permanent": true
+    },
+    {
       "source": "/aanleg-van-vloer",
       "destination": "/projecten",
       "permanent": true

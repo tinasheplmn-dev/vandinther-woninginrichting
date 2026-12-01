@@ -39,6 +39,14 @@
 /feed/ /feed.xml 301
 /blog/feed /feed.xml 301
 /blog/feed/ /feed.xml 301
+/blog/pvc-vloer-in-den-bosch /pvc-vloer-in-den-bosch 301
+/blog/pvc-vloer-in-den-bosch/ /pvc-vloer-in-den-bosch 301
+/blog/visgraat-pvc-vloer /visgraat-pvc-vloer 301
+/blog/visgraat-pvc-vloer/ /visgraat-pvc-vloer 301
+/blog/woonwinkel-den-bosch /woonwinkel-den-bosch 301
+/blog/woonwinkel-den-bosch/ /woonwinkel-den-bosch 301
+/blog/de-juiste-zonwering-voor-uw-huis /de-juiste-zonwering-voor-uw-huis 301
+/blog/de-juiste-zonwering-voor-uw-huis/ /de-juiste-zonwering-voor-uw-huis 301
 /aanleg-van-vloer /projecten 301
 /aanleg-van-vloer/ /projecten 301
 /aanleg-donkere-vloer /projecten 301
