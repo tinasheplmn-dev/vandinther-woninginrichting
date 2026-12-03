@@ -93,63 +93,243 @@
       "permanent": true
     },
     {
-      "source": "/pvc-vloeren",
-      "destination": "/vloeren",
-      "permanent": true
-    },
-    {
-      "source": "/pvc-vloeren/",
-      "destination": "/vloeren",
-      "permanent": true
-    },
-    {
       "source": "/pvc-vloeren-lp",
-      "destination": "/vloeren",
+      "destination": "/pvc-vloeren",
       "permanent": true
     },
     {
       "source": "/pvc-vloeren-lp/",
-      "destination": "/vloeren",
+      "destination": "/pvc-vloeren",
       "permanent": true
     },
     {
       "source": "/pvc-vloer-den-bosch-lp",
-      "destination": "/vloeren",
+      "destination": "/pvc-vloeren",
       "permanent": true
     },
     {
       "source": "/pvc-vloer-den-bosch-lp/",
-      "destination": "/vloeren",
+      "destination": "/pvc-vloeren",
       "permanent": true
     },
     {
-      "source": "/gordijnen",
-      "destination": "/raambekleding#gordijnen",
+      "source": "/pvc-vloer-den-bosch",
+      "destination": "/pvc-vloeren",
       "permanent": true
     },
     {
-      "source": "/gordijnen/",
-      "destination": "/raambekleding#gordijnen",
+      "source": "/pvc-vloer-den-bosch/",
+      "destination": "/pvc-vloeren",
       "permanent": true
     },
     {
       "source": "/duo-rolgordijnen",
-      "destination": "/raambekleding#duo-rolgordijnen",
+      "destination": "/rolgordijnen",
       "permanent": true
     },
     {
       "source": "/duo-rolgordijnen/",
-      "destination": "/raambekleding#duo-rolgordijnen",
+      "destination": "/rolgordijnen",
       "permanent": true
     },
     {
       "source": "/houten-jaloezieen",
-      "destination": "/raambekleding#houten-jaloezieen",
+      "destination": "/jaloezieen",
       "permanent": true
     },
     {
       "source": "/houten-jaloezieen/",
-      "destination": "/raambekleding#houten-jaloezieen",
+      "destination": "/jaloezieen",
+      "permanent": true
+    },
+    {
+      "source": "/vloeren/pvc",
+      "destination": "/pvc-vloeren",
+      "permanent": true
+    },
+    {
+      "source": "/vloeren/pvc/",
+      "destination": "/pvc-vloeren",
+      "permanent": true
+    },
+    {
+      "source": "/visgraat",
+      "destination": "/visgraat-pvc-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/visgraat/",
+      "destination": "/visgraat-pvc-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/visgraatvloer",
+      "destination": "/visgraat-pvc-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/visgraatvloer/",
+      "destination": "/visgraat-pvc-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/trap",
+      "destination": "/traprenovatie",
+      "permanent": true
+    },
+    {
+      "source": "/trap/",
+      "destination": "/traprenovatie",
+      "permanent": true
+    },
+    {
+      "source": "/trapstoffering",
+      "destination": "/traprenovatie",
+      "permanent": true
+    },
+    {
+      "source": "/trapstoffering/",
+      "destination": "/traprenovatie",
+      "permanent": true
+    },
+    {
+      "source": "/vloerbedekking",
+      "destination": "/tapijt",
+      "permanent": true
+    },
+    {
+      "source": "/vloerbedekking/",
+      "destination": "/tapijt",
+      "permanent": true
+    },
+    {
+      "source": "/vinyl",
+      "destination": "/vinyl-en-marmoleum",
+      "permanent": true
+    },
+    {
+      "source": "/vinyl/",
+      "destination": "/vinyl-en-marmoleum",
+      "permanent": true
+    },
+    {
+      "source": "/marmoleum",
+      "destination": "/vinyl-en-marmoleum",
+      "permanent": true
+    },
+    {
+      "source": "/marmoleum/",
+      "destination": "/vinyl-en-marmoleum",
+      "permanent": true
+    },
+    {
+      "source": "/hout",
+      "destination": "/houten-vloeren",
+      "permanent": true
+    },
+    {
+      "source": "/hout/",
+      "destination": "/houten-vloeren",
+      "permanent": true
+    },
+    {
+      "source": "/rolgordijn",
+      "destination": "/rolgordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/rolgordijn/",
+      "destination": "/rolgordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/jaloezie",
+      "destination": "/jaloezieen",
+      "permanent": true
+    },
+    {
+      "source": "/jaloezie/",
+      "destination": "/jaloezieen",
+      "permanent": true
+    },
+    {
+      "source": "/screen",
+      "destination": "/screens",
+      "permanent": true
+    },
+    {
+      "source": "/screen/",
+      "destination": "/screens",
+      "permanent": true
+    },
+    {
+      "source": "/rolluik",
+      "destination": "/rolluiken",
+      "permanent": true
+    },
+    {
+      "source": "/rolluik/",
+      "destination": "/rolluiken",
+      "permanent": true
+    },
+    {
+      "source": "/uitvalscherm",
+      "destination": "/uitvalschermen",
+      "permanent": true
+    },
+    {
+      "source": "/uitvalscherm/",
+      "destination": "/uitvalschermen",
+      "permanent": true
+    },
+    {
+      "source": "/zonnescherm",
+      "destination": "/uitvalschermen",
+      "permanent": true
+    },
+    {
+      "source": "/zonnescherm/",
+      "destination": "/uitvalschermen",
+      "permanent": true
+    },
+    {
+      "source": "/stucen",
+      "destination": "/stucwerk",
+      "permanent": true
+    },
+    {
+      "source": "/stucen/",
+      "destination": "/stucwerk",
+      "permanent": true
+    },
+    {
+      "source": "/stukwerk",
+      "destination": "/stucwerk",
+      "permanent": true
+    },
+    {
+      "source": "/stukwerk/",
+      "destination": "/stucwerk",
+      "permanent": true
+    },
+    {
+      "source": "/regio",
+      "destination": "/werkgebied",
+      "permanent": true
+    },
+    {
+      "source": "/regio/",
+      "destination": "/werkgebied",
+      "permanent": true
+    },
+    {
+      "source": "/den-bosch",
+      "destination": "/werkgebied",
+      "permanent": true
+    },
+    {
+      "source": "/den-bosch/",
+      "destination": "/werkgebied",
       "permanent": true
     },
     {
@@ -243,6 +423,46 @@
       "permanent": true
     },
     {
+      "source": "/blog/wat-kost-een-nieuwe-vloer",
+      "destination": "/wat-kost-een-nieuwe-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wat-kost-een-nieuwe-vloer/",
+      "destination": "/wat-kost-een-nieuwe-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vloer-op-vloerverwarming",
+      "destination": "/vloer-op-vloerverwarming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vloer-op-vloerverwarming/",
+      "destination": "/vloer-op-vloerverwarming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gordijnen-of-rolgordijnen",
+      "destination": "/gordijnen-of-rolgordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gordijnen-of-rolgordijnen/",
+      "destination": "/gordijnen-of-rolgordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stucwerk-of-spachtelputz",
+      "destination": "/stucwerk-of-spachtelputz",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stucwerk-of-spachtelputz/",
+      "destination": "/stucwerk-of-spachtelputz",
+      "permanent": true
+    },
+    {
       "source": "/aanleg-van-vloer",
       "destination": "/projecten",
       "permanent": true
@@ -323,16 +543,6 @@
       "permanent": true
     },
     {
-      "source": "/tapijt",
-      "destination": "/projecten",
-      "permanent": true
-    },
-    {
-      "source": "/tapijt/",
-      "destination": "/projecten",
-      "permanent": true
-    },
-    {
       "source": "/post-sitemap.xml",
       "destination": "/sitemap.xml",
       "permanent": true
@@ -398,6 +608,141 @@
       "permanent": true
     },
     {
+      "source": "/werkgebied/",
+      "destination": "/werkgebied",
+      "permanent": true
+    },
+    {
+      "source": "/pvc-vloeren/",
+      "destination": "/pvc-vloeren",
+      "permanent": true
+    },
+    {
+      "source": "/laminaat/",
+      "destination": "/laminaat",
+      "permanent": true
+    },
+    {
+      "source": "/tapijt/",
+      "destination": "/tapijt",
+      "permanent": true
+    },
+    {
+      "source": "/houten-vloeren/",
+      "destination": "/houten-vloeren",
+      "permanent": true
+    },
+    {
+      "source": "/vinyl-en-marmoleum/",
+      "destination": "/vinyl-en-marmoleum",
+      "permanent": true
+    },
+    {
+      "source": "/traprenovatie/",
+      "destination": "/traprenovatie",
+      "permanent": true
+    },
+    {
+      "source": "/gordijnen/",
+      "destination": "/gordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/rolgordijnen/",
+      "destination": "/rolgordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/jaloezieen/",
+      "destination": "/jaloezieen",
+      "permanent": true
+    },
+    {
+      "source": "/screens/",
+      "destination": "/screens",
+      "permanent": true
+    },
+    {
+      "source": "/rolluiken/",
+      "destination": "/rolluiken",
+      "permanent": true
+    },
+    {
+      "source": "/uitvalschermen/",
+      "destination": "/uitvalschermen",
+      "permanent": true
+    },
+    {
+      "source": "/stucwerk/",
+      "destination": "/stucwerk",
+      "permanent": true
+    },
+    {
+      "source": "/spachtelputz/",
+      "destination": "/spachtelputz",
+      "permanent": true
+    },
+    {
+      "source": "/rosmalen/",
+      "destination": "/rosmalen",
+      "permanent": true
+    },
+    {
+      "source": "/vught/",
+      "destination": "/vught",
+      "permanent": true
+    },
+    {
+      "source": "/vlijmen/",
+      "destination": "/vlijmen",
+      "permanent": true
+    },
+    {
+      "source": "/drunen/",
+      "destination": "/drunen",
+      "permanent": true
+    },
+    {
+      "source": "/empel-en-engelen/",
+      "destination": "/empel-en-engelen",
+      "permanent": true
+    },
+    {
+      "source": "/nuland/",
+      "destination": "/nuland",
+      "permanent": true
+    },
+    {
+      "source": "/berlicum/",
+      "destination": "/berlicum",
+      "permanent": true
+    },
+    {
+      "source": "/sint-michielsgestel/",
+      "destination": "/sint-michielsgestel",
+      "permanent": true
+    },
+    {
+      "source": "/den-dungen/",
+      "destination": "/den-dungen",
+      "permanent": true
+    },
+    {
+      "source": "/schijndel/",
+      "destination": "/schijndel",
+      "permanent": true
+    },
+    {
+      "source": "/boxtel/",
+      "destination": "/boxtel",
+      "permanent": true
+    },
+    {
+      "source": "/oss/",
+      "destination": "/oss",
+      "permanent": true
+    },
+    {
       "source": "/pvc-vloer-in-den-bosch/",
       "destination": "/pvc-vloer-in-den-bosch",
       "permanent": true
@@ -415,6 +760,26 @@
     {
       "source": "/de-juiste-zonwering-voor-uw-huis/",
       "destination": "/de-juiste-zonwering-voor-uw-huis",
+      "permanent": true
+    },
+    {
+      "source": "/wat-kost-een-nieuwe-vloer/",
+      "destination": "/wat-kost-een-nieuwe-vloer",
+      "permanent": true
+    },
+    {
+      "source": "/vloer-op-vloerverwarming/",
+      "destination": "/vloer-op-vloerverwarming",
+      "permanent": true
+    },
+    {
+      "source": "/gordijnen-of-rolgordijnen/",
+      "destination": "/gordijnen-of-rolgordijnen",
+      "permanent": true
+    },
+    {
+      "source": "/stucwerk-of-spachtelputz/",
+      "destination": "/stucwerk-of-spachtelputz",
       "permanent": true
     }
   ],

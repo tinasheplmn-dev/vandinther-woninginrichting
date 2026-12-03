@@ -6,7 +6,7 @@
   <atom:link href="https://vandintherwoninginrichting.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Advies over vloeren, raambekleding en zonwering uit ’s-Hertogenbosch.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 10 Nov 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 08:00:00 GMT</lastBuildDate>
   <item>
     <title>PVC vloer: waarom kiezen, en hoe wordt hij gelegd?</title>
     <link>https://vandintherwoninginrichting.nl/pvc-vloer-in-den-bosch</link>
@@ -38,6 +38,38 @@
     <pubDate>Tue, 04 Jul 2023 08:00:00 GMT</pubDate>
     <category>Zonwering</category>
     <description>Rolluik, zonnescherm of screen? Vijf dingen om op te letten bij het kiezen van zonwering: type, materiaal, maat en montage, stijl en budget.</description>
+  </item>
+  <item>
+    <title>Wat kost een nieuwe vloer? Zo is de prijs opgebouwd</title>
+    <link>https://vandintherwoninginrichting.nl/wat-kost-een-nieuwe-vloer</link>
+    <guid isPermaLink="true">https://vandintherwoninginrichting.nl/wat-kost-een-nieuwe-vloer</guid>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Vloeren</category>
+    <description>Waaruit bestaat de prijs van een nieuwe vloer? Materiaal, ondervloer, egaliseren, leggen, plinten en afvoer. Met onze prijzen voor PVC per m².</description>
+  </item>
+  <item>
+    <title>Welke vloer kan op vloerverwarming?</title>
+    <link>https://vandintherwoninginrichting.nl/vloer-op-vloerverwarming</link>
+    <guid isPermaLink="true">https://vandintherwoninginrichting.nl/vloer-op-vloerverwarming</guid>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Vloeren</category>
+    <description>PVC, laminaat, hout, vinyl of tapijt op vloerverwarming: wat kan wel en wat niet? Waarom de warmteweerstand bepaalt of uw vloer warm wordt.</description>
+  </item>
+  <item>
+    <title>Gordijnen of rolgordijnen: wat past bij uw raam?</title>
+    <link>https://vandintherwoninginrichting.nl/gordijnen-of-rolgordijnen</link>
+    <guid isPermaLink="true">https://vandintherwoninginrichting.nl/gordijnen-of-rolgordijnen</guid>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Raambekleding</category>
+    <description>Gordijnen, DUO rolgordijnen of houten jaloezieën: wat past bij uw raam en uw kamer? De verschillen in licht, privacy, geluid en onderhoud op een rij.</description>
+  </item>
+  <item>
+    <title>Glad stucwerk of Spachtelputz: wat kiest u?</title>
+    <link>https://vandintherwoninginrichting.nl/stucwerk-of-spachtelputz</link>
+    <guid isPermaLink="true">https://vandintherwoninginrichting.nl/stucwerk-of-spachtelputz</guid>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Wand en plafond</category>
+    <description>Glad stucwerk of Spachtelputz op uw wand? Het verschil in uitstraling, in wat het verbergt en in onderhoud, en wanneer welke keuze verstandig is.</description>
   </item>
 </channel>
 </rss>
